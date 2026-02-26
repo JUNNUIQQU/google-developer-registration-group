@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>GDG Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cartoon Background Elements -->
+<div class="pokeball"></div>
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+
+<!-- Intro Screen -->
+<div class="intro" id="intro">
+    <h1 class="logo-text">⚡ GDG Event World ⚡</h1>
+    <p class="tagline">Catch Knowledge Like a Trainer!</p>
+    <button onclick="showAuth()">Start Journey</button>
+</div>
+
+<!-- Login Page -->
+<div class="auth-container hidden" id="authBox">
+    <div class="card">
+        <h2>Trainer Login</h2>
+        <input type="email" placeholder="Email (example@gmail.com)">
+        <input type="password" placeholder="Password">
+        <button onclick="showRegister()">Login</button>
+        <p>No account? <span onclick="showRegister()">Sign Up</span></p>
+    </div>
+</div>
+
+<!-- Registration Page -->
+<div class="form-container hidden" id="registerBox">
+    <div class="form-card">
+        <h2>GDG Event Registration</h2>
+
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Full Name (e.g., Junaid Khan)" required>
+            <input type="email" placeholder="Email (example@gmail.com)" required>
+            <input type="text" placeholder="College Name (XYZ Engineering College)" required>
+            <input type="tel" placeholder="Phone Number (10 digits)" pattern="[0-9]{10}" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p id="successMsg"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
